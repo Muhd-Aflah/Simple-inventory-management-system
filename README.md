@@ -1,4 +1,4 @@
-# 📦 Simple Inventory Management System
+# 📦 SIMPLE-INVENTORY-MANAGEMENT-SYSTEM
 
 A lightweight and beginner‑friendly Inventory Management System built using **Node.js**. This project stores product data, manages stock, and provides an easy backend to expand and learn from.
 
